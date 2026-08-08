@@ -1,0 +1,111 @@
+.contribution-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+    width: 100%; /* 추가 */
+    margin-top: var(--space-4);
+    /* margin-bottom: var(--space-4); */
+
+    max-height: 640px; /* 카드 2줄 정도 높이, 프로젝트에 맞게 조정 */
+    overflow-y: auto;
+    padding-right: var(--space-2); /* 스크롤바와 카드 사이 여백 */
+}
+
+/* 스크롤바 스타일링 (선택) */
+.contribution-grid::-webkit-scrollbar {
+    width: 6px;
+}
+.contribution-grid::-webkit-scrollbar-thumb {
+    background: var(--color-gray-300);
+    border-radius: 999px;
+}
+
+/* 스크롤 가능함을 암시하는 하단 페이드 (선택) */
+.contribution-grid-wrapper {
+    position: relative;
+    padding-bottom: 10px;
+}
+.contribution-grid-wrapper::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 32px;
+    background: linear-gradient(to bottom, transparent, var(--color-gray-100));
+    pointer-events: none;
+}
+
+.contribution-card {
+    padding: var(--space-5);
+
+    background: var(--bg-surface);
+
+    border: 1px solid var(--border-card);
+
+    border-radius: var(--radius-lg);
+
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--space-3);
+}
+
+.contribution-title {
+    font-family: var(--font-title);
+
+    font-size: clamp(1rem, 1.2vw, 1.25rem);
+
+    font-weight: var(--font-semibold);
+
+    color: var(--text-title);
+}
+
+.contribution-description {
+    font-size: clamp(0.875rem, 1vw, 1rem);
+
+    line-height: 1.8;
+
+    color: var(--text-description);
+    white-space: pre-line;
+}
+
+/* Contribution 요약 */
+
+.contribution-summary-text {
+    font-size: clamp(0.8rem, 1vw, 1rem);
+    line-height: var(--leading-normal);
+    color: var(--color-gray-800);
+    margin-bottom: var(--space-4);
+    padding-left: 1.25rem;
+    border-left: 2px solid var(--color-gray-300);
+}
+
+/* .contribution-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.contribution-tag {
+    padding: var(--space-1) var(--space-3);
+    background: var(--bg-surface-muted);
+    color: var(--color-primary-600);
+    border-radius: var(--radius-full);
+    font-size: var(--text-sm);
+    font-weight: var(--font-medium);
+} */
+
+/* Tablet */
+/* @media only screen and (min-width: 601px) and (max-width: 1024px) {
+    .contribution-grid {
+        grid-template-columns: 1fr;
+    }
+} */
+
+/* 모바일 대응 */
+@media (max-width: 600px) {
+    .contribution-grid {
+        grid-template-columns: 1fr;
+    }
+}

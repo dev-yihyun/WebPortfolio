@@ -1,0 +1,77 @@
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+    margin-top: 1rem;
+
+    max-height: 640px; /* 카드 2줄 정도 높이, 프로젝트에 맞게 조정 */
+    overflow-y: auto;
+    padding-right: var(--space-2); /* 스크롤바와 카드 사이 여백 */
+}
+
+/* 스크롤바 스타일링 (선택) */
+.feature-grid::-webkit-scrollbar {
+    width: 6px;
+}
+.feature-grid::-webkit-scrollbar-thumb {
+    background: var(--color-gray-300);
+    border-radius: 999px;
+}
+
+/* 스크롤 가능함을 암시하는 하단 페이드 (선택) */
+.feature-grid-wrapper {
+    position: relative;
+}
+.feature-grid-wrapper::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 32px;
+    background: linear-gradient(to bottom, transparent, var(--color-gray-100));
+    pointer-events: none;
+}
+
+.feature-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+
+    padding: var(--space-5);
+
+    border: 1px solid var(--border-card);
+    border-radius: var(--radius-lg);
+    background: var(--bg-surface);
+}
+
+.feature-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.feature-description {
+    color: var(--text-description);
+    line-height: 1.7;
+    white-space: pre-line;
+}
+
+.feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    padding-left: 1.25rem;
+    border-left: 2px solid var(--color-gray-300);
+}
+
+.feature-list li {
+    line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+}

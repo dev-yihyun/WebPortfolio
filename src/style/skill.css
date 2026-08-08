@@ -1,0 +1,50 @@
+.skill-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    width: 70%;
+}
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: var(--space-3);
+}
+
+.skill-card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.skill-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: start;
+    gap: var(--space-4);
+}
+
+.skill-header h2 {
+    font-size: var(--text-4xl);
+}
+.skill-header p {
+    font-size: var(--text-md);
+}
+
+/* Tablet */
+@media only screen and (min-width: 601px) and (max-width: 1024px) {
+    .skill-section {
+        width: 90%;
+    }
+}
+
+/* Mobile */
+@media only screen and (max-width: 600px) {
+    .skill-card-grid {
+        grid-template-columns: 1fr;
+    }
+    .skill-section {
+        width: 90%;
+    }
+}

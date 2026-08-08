@@ -1,0 +1,29 @@
+.empty-card {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    min-height: 300px;
+}
+
+.empty-card .card-content {
+    text-align: center;
+}
+
+.project-empty {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 400px;
+}
+
+.empty-card:hover {
+    transform: none !important;
+    box-shadow: var(--shadow-sm) !important;
+    filter: none !important;
+}
+
+.project-main-section {
+    min-height: auto;
+}

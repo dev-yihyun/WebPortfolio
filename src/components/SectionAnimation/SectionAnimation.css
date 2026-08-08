@@ -1,0 +1,38 @@
+.section-animation-wrapper {
+    overflow: hidden;
+    width: 100%;
+}
+
+.section-animation {
+    opacity: 0;
+    /* filter: blur(8px); */
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease,
+        filter 0.8s ease;
+
+    will-change: transform, opacity;
+}
+
+/* 방향 */
+
+.section-animation.up {
+    transform: translateY(60px);
+}
+
+.section-animation.left {
+    transform: translateX(-80px);
+}
+
+.section-animation.right {
+    transform: translateX(80px);
+}
+
+/* 화면에 보이면 */
+
+.section-animation.show {
+    opacity: 1;
+    /* filter: blur(0); */
+    transform: translate(0, 0);
+}

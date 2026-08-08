@@ -1,0 +1,109 @@
+.tabs {
+    display: flex;
+    gap: 8px;
+}
+
+.tabs-horizontal {
+    flex-direction: column;
+}
+
+.tabs-vertical {
+    flex-direction: row;
+}
+
+.tabs-list {
+    display: inline-flex;
+    width: fit-content;
+    padding: 3px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+.tabs-list-horizontal {
+    height: 32px;
+}
+
+.tabs-list-vertical {
+    flex-direction: column;
+}
+
+/* Default Variant */
+
+.tabs-list-default {
+    background: #f3f4f6;
+}
+
+/* Line Variant */
+
+.tabs-list-line {
+    background: transparent;
+    gap: 4px;
+    border-radius: 0;
+}
+
+.tabs-trigger {
+    position: relative;
+    border: none;
+    background: transparent;
+    border-radius: 6px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    color: #666;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.tabs-trigger:hover {
+    color: #111;
+}
+
+.tabs-trigger:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Default Active */
+
+.tabs-list-default .tabs-trigger.active {
+    background: white;
+    color: #111;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Line Active */
+
+.tabs-list-line .tabs-trigger.active {
+    color: #111;
+}
+
+.tabs-list-line.tabs-list-horizontal .tabs-trigger.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -5px;
+    height: 2px;
+    background: #111;
+}
+
+.tabs-list-line.tabs-list-vertical .tabs-trigger.active::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: -4px;
+    width: 2px;
+    background: #111;
+}
+
+.tabs-content {
+    flex: 1;
+    font-size: 14px;
+    padding: 10px;
+}
+
+.tab-description {
+    margin-bottom: 10px;
+}

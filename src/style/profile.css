@@ -1,0 +1,485 @@
+.profile-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.profile-sidebar {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+/*  */
+.profile-image-wrapper {
+    position: relative;
+}
+
+.profile-image-bg {
+    position: absolute;
+    width: 80%;
+    height: 80%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--color-primary-200);
+    top: 0;
+    right: 0;
+    z-index: 0;
+    animation: imgFloat 5s ease-in-out infinite;
+}
+
+.profile-image {
+    width: clamp(220px, 13vw, 380px);
+    border-bottom-right-radius: 50%;
+    border-bottom-left-radius: 50%;
+    filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.5));
+    z-index: 1;
+}
+
+/*  */
+/* 반응형 필요 */
+.profile-social {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.profile-social-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.profile-social-link {
+    cursor: pointer;
+
+    width: 48px;
+    height: 48px;
+    background-color: var(--color-white);
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 1.8rem;
+
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.profile-social-link:hover {
+    transform: translateY(-5px);
+}
+
+.profile-sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/*  */
+.profile-title {
+    color: #cdd7e6;
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .profile-section {
+        width: 70%;
+    }
+
+    .profile-image-wrapper {
+        margin-right: 3rem;
+    }
+
+    .profile-image {
+        width: 35vw;
+        height: auto;
+    }
+
+    /*  */
+
+    .profile-section {
+        display: flex;
+        flex-direction: row-reverse;
+
+        position: relative;
+    }
+
+    .profile-sidebar {
+        position: absolute;
+        top: 50%; /* 부모 높이의 절반만큼 아래로 이동 */
+        right: 0; /* 부모의 오른쪽 끝에 딱 붙임 */
+        transform: translateY(-50%); /* 요소의 높이 절반만큼 다시 위로 올려 완벽한 중앙 배치 */
+    }
+
+    /*  */
+    .profile-content {
+        width: 85%;
+    }
+
+    .profile-header {
+        display: flex;
+        justify-content: end;
+        position: relative;
+    }
+
+    .profile-title {
+        font-size: 15vw;
+        z-index: -1;
+        position: absolute;
+    }
+
+    .profile-item-text {
+        font-size: var(--text-md);
+    }
+
+    .profile-body {
+        z-index: 1;
+
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: start;
+
+        gap: 1.5rem;
+
+        margin-top: 10rem;
+    }
+
+    .profile-intro {
+        font-size: clamp(1.2rem, 10vw, 1.9rem);
+        /* margin-bottom: 2rem; */
+    }
+
+    /*  */
+
+    .profile-item {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-5);
+    }
+
+    .profile-item-title {
+        font-size: 1.5rem;
+    }
+
+    .profile-item-text {
+        padding-left: 1.5rem;
+    }
+
+    /*  */
+    .profile-history {
+        padding-left: 1rem;
+        margin-left: 0.5rem;
+        border-left: 2px solid var(--color-gray-300);
+
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+
+        gap: var(--space-1);
+    }
+
+    .profile-history-title {
+        font-size: var(--text-lg);
+    }
+
+    .profile-history-role {
+        font-size: var(--text-base);
+        color: var(--text-subtitle);
+    }
+    .profile-history-date {
+        font-size: var(--text-sm);
+
+        color: var(--text-description);
+    }
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .profile-section {
+        display: flex;
+        flex-direction: row-reverse;
+
+        position: relative;
+    }
+
+    .profile-sidebar {
+        position: absolute;
+        top: 50%; /* 부모 높이의 절반만큼 아래로 이동 */
+        right: 0; /* 부모의 오른쪽 끝에 딱 붙임 */
+        transform: translateY(-50%); /* 요소의 높이 절반만큼 다시 위로 올려 완벽한 중앙 배치 */
+    }
+
+    /*  */
+
+    .profile-image {
+        width: 50vw;
+        height: auto;
+    }
+
+    /*  */
+    /*  */
+    .profile-content {
+        width: 85%;
+    }
+
+    .profile-header {
+        display: flex;
+        justify-content: end;
+    }
+
+    .profile-title {
+        font-size: 15vw;
+        margin-bottom: -2rem;
+        z-index: -1;
+    }
+
+    .profile-item-text {
+        font-size: var(--text-md);
+    }
+
+    .profile-body {
+        z-index: 1;
+
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: start;
+
+        gap: 1.5rem;
+    }
+
+    .profile-intro {
+        font-size: clamp(1.2rem, 10vw, 1.9rem);
+        /* margin-bottom: 2rem; */
+    }
+
+    /*  */
+
+    .profile-item {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-5);
+    }
+
+    .profile-item-title {
+        font-size: 1.5rem;
+    }
+
+    .profile-item-text {
+        padding-left: 1.5rem;
+    }
+
+    /*  */
+    .profile-history {
+        padding-left: 1rem;
+        margin-left: 0.5rem;
+        border-left: 2px solid var(--color-gray-300);
+
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+
+        gap: var(--space-1);
+    }
+
+    .profile-history-title {
+        font-size: var(--text-lg);
+    }
+
+    .profile-history-role {
+        font-size: var(--text-base);
+        color: var(--text-subtitle);
+    }
+    .profile-history-date {
+        font-size: var(--text-sm);
+
+        color: var(--text-description);
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .profile-image {
+        width: 55vw;
+        height: auto;
+    }
+
+    /*  */
+    .profile-content {
+        width: 85%;
+    }
+
+    .profile-header {
+        display: flex;
+        justify-content: end;
+    }
+
+    .profile-title {
+        font-size: 15vw;
+        margin-bottom: -2rem;
+        z-index: -1;
+    }
+
+    .profile-item-text {
+        font-size: var(--text-md);
+    }
+
+    .profile-body {
+        z-index: 1;
+
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: start;
+
+        gap: 1.5rem;
+    }
+
+    .profile-intro {
+        font-size: clamp(1.2rem, 10vw, 1.9rem);
+        /* margin-bottom: 2rem; */
+    }
+
+    /*  */
+
+    .profile-item {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-5);
+    }
+
+    .profile-item-title {
+        font-size: 1.5rem;
+    }
+
+    .profile-item-text {
+        padding-left: 1.5rem;
+    }
+
+    /*  */
+    .profile-history {
+        padding-left: 1rem;
+        margin-left: 0.5rem;
+        border-left: 2px solid var(--color-gray-300);
+
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+
+        gap: var(--space-1);
+    }
+
+    .profile-history-title {
+        font-size: var(--text-lg);
+    }
+
+    .profile-history-role {
+        font-size: var(--text-base);
+        color: var(--text-subtitle);
+    }
+    .profile-history-date {
+        font-size: var(--text-sm);
+
+        color: var(--text-description);
+    }
+}
+
+@keyframes bgFloat {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(10px);
+    }
+}
+
+@keyframes imgFloat {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* 템플릿 */
+.profile-section {
+}
+
+.profile-sidebar {
+}
+
+.profile-image-wrapper {
+}
+
+.profile-image-bg {
+}
+
+.profile-image {
+}
+
+.profile-social {
+}
+
+.profile-social-link {
+}
+
+.profile-social-icon {
+}
+
+.profile-content {
+}
+
+.profile-header {
+}
+
+.profile-title {
+}
+
+.profile-body {
+}
+
+.profile-intro {
+}
+
+.profile-role {
+}
+
+.profile-name {
+}
+
+.profile-item {
+}
+
+.profile-item-title {
+}
+
+.profile-item-text {
+}
+
+.profile-history {
+}
+
+.profile-history-title {
+}
+
+.profile-history-role {
+}
+
+.profile-history-date {
+}
