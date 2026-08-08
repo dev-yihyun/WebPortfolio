@@ -1,0 +1,264 @@
+.about-title-bg {
+    /* color: #b0c8f2; */
+    color: #ced8eb;
+    z-index: 1;
+    font-family: var(--font-display);
+    line-height: 1;
+}
+.about-image {
+    z-index: 2;
+    filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.3));
+
+    /* 둥실거리는 애니메이션 */
+    animation: floating 3s ease-in-out infinite;
+}
+
+.about-list {
+    counter-reset: keyword;
+}
+
+.about-list li {
+    color: #909090;
+    cursor: pointer;
+}
+
+.about-list strong {
+    counter-increment: keyword;
+    position: relative;
+    display: inline-block;
+    color: var(--text-color);
+}
+
+.about-list strong::after {
+    content: "0" counter(keyword);
+    position: absolute;
+    color: #999;
+}
+
+.about-list li:hover,
+.about-list li:hover strong::after {
+    color: var(--text-color);
+    transition: color 0.3s ease;
+}
+
+/* 밑줄 */
+.about-list strong::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 3px;
+    background: #f54;
+
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.35s ease-out;
+}
+
+.about-list li:hover strong::before {
+    transform: scaleX(1);
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .about-section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        justify-content: center;
+        align-items: center;
+
+        gap: 1.5rem;
+        width: 70%;
+    }
+
+    .about-left {
+        position: relative;
+
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+
+        height: 70vh;
+        flex: 1;
+    }
+
+    .about-title-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        font-size: 10vw;
+    }
+
+    .about-image {
+        width: 450px;
+    }
+
+    /* list */
+    .about-list {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        height: 50vw;
+        gap: 1.5rem;
+    }
+
+    .about-list li {
+        line-height: 1.25;
+        font-size: 1.8rem;
+        letter-spacing: -1px;
+    }
+
+    .about-list strong {
+        margin-right: 1.2rem;
+    }
+
+    .about-list strong::after {
+        top: 0;
+        right: -1.25em;
+
+        font-size: 0.5em;
+    }
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .about-section {
+        display: grid;
+        grid-template-columns: 1fr 1.2fr;
+        justify-content: center;
+        align-items: center;
+
+        gap: 10px;
+    }
+
+    .about-left {
+        position: relative;
+
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+
+        height: 55vh;
+        flex: 1;
+    }
+
+    .about-title-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        font-size: 10vw;
+    }
+
+    .about-image {
+        width: 400px;
+    }
+
+    /* list */
+    .about-list {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 0.8rem;
+
+        height: 50vh;
+    }
+
+    .about-list li {
+        line-height: 1.25;
+        font-size: 1.8rem;
+        letter-spacing: -1px;
+    }
+
+    .about-list strong {
+        margin-right: 1.2rem;
+    }
+
+    .about-list strong::after {
+        top: 0;
+        right: -1.25em;
+
+        font-size: 0.5em;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .about-section {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .about-left {
+        position: relative;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        /* width: 80%; */
+        width: 70vw;
+        height: 45vh;
+        /* margin-top: 8rem; */
+    }
+
+    .about-title-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        font-size: 18vw;
+    }
+
+    .about-image {
+        width: 300px;
+        height: auto;
+    }
+
+    /* list */
+    .about-list {
+        display: flex;
+        flex-direction: column;
+
+        width: 80vw;
+        gap: 0.8rem;
+    }
+
+    .about-list li {
+        line-height: 1.25;
+        font-size: 1.5rem;
+        letter-spacing: -1px;
+    }
+
+    .about-list strong {
+        margin-right: 1.2rem;
+    }
+
+    .about-list strong::after {
+        top: 0;
+        right: -1.25em;
+
+        font-size: 0.5em;
+    }
+}
+
+@keyframes floating {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}

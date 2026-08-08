@@ -1,0 +1,43 @@
+@import "./tokens.css";
+@import "./semantic.css";
+@import "./fonts.css";
+@import "./typography.css";
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 3rem;
+}
+
+/* Desktop */
+@media only screen and (min-width: 1025px) {
+}
+
+/* Tablet */
+@media only screen and (min-width: 601px) and (max-width: 1024px) {
+}
+
+/* Mobile */
+@media only screen and (max-width: 600px) {
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+}

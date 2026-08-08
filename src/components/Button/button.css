@@ -1,0 +1,154 @@
+/* Base */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+
+    border: 1px solid transparent;
+    border-radius: 8px;
+
+    /* font-size: 14px; */
+    font-size: clamp(0.8rem, 1vw, 0.95rem);
+    font-weight: 500;
+    white-space: nowrap;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+
+    outline: none;
+    user-select: none;
+}
+
+.btn:active {
+    transform: translateY(1px);
+}
+
+.btn:disabled {
+    pointer-events: none;
+    opacity: 0.5;
+}
+
+/* ===================== */
+/* Variants */
+/* ===================== */
+
+.btn-default {
+    /* background: #2563eb; */
+    background-color: #222;
+    color: white;
+}
+
+.btn-default:hover {
+    opacity: 0.9;
+}
+
+.btn-outline {
+    background: white;
+    color: #222;
+    border-color: #d1d5db;
+}
+
+.btn-outline:hover {
+    background: #f3f4f6;
+}
+
+.btn-secondary {
+    background: #e5e7eb;
+    color: #111827;
+}
+
+.btn-secondary:hover {
+    background: #d1d5db;
+}
+
+.btn-ghost {
+    background: transparent;
+    color: #111827;
+}
+
+.btn-ghost:hover {
+    background: #f3f4f6;
+}
+
+.btn-destructive {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.btn-destructive:hover {
+    background: #fecaca;
+}
+
+.btn-link {
+    background: transparent;
+    border: none;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.btn-link:hover {
+    text-decoration: underline;
+}
+
+/* ===================== */
+/* Sizes */
+/* ===================== */
+
+.btn-xs {
+    height: 24px;
+    padding: 0 8px;
+    font-size: 12px;
+    border-radius: 6px;
+}
+
+.btn-sm {
+    height: 28px;
+    padding: 0 10px;
+    font-size: 13px;
+}
+
+.btn-default.btn-default,
+.btn-default-size {
+    height: 32px;
+    padding: 0 12px;
+}
+
+.btn-lg {
+    height: 36px;
+    padding: 0 16px;
+    /* font-size: 15px; */
+    font-size: var(--text-base);
+}
+
+/* Icon */
+
+.btn-icon {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+}
+
+.btn-icon-xs {
+    width: 24px;
+    height: 24px;
+    padding: 0;
+}
+
+.btn-icon-sm {
+    width: 28px;
+    height: 28px;
+    padding: 0;
+}
+
+.btn-icon-lg {
+    width: 36px;
+    height: 36px;
+    padding: 0;
+}
+
+/* Focus */
+
+.btn:focus-visible {
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}

@@ -1,0 +1,171 @@
+.contact-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: space-evenly;
+}
+
+.contact-title {
+    font-size: var(--text-4xl);
+
+    line-height: 1;
+    font-weight: 800;
+    color: var(--color-black);
+}
+
+.contact-title span {
+    color: #4f63ff;
+}
+
+.contact-divider {
+    width: 55px;
+    height: 4px;
+    background: #4f63ff;
+    border-radius: 20px;
+}
+
+.contact-info-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    gap: 1rem;
+}
+
+.contact-info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact-info-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 18px;
+    background: #f3f6ff;
+    color: #4f63ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-info-card:hover,
+.contact-card:hover {
+    transform: none !important;
+    box-shadow: var(--shadow-sm) !important;
+    filter: none !important;
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .contact-section {
+        /* display: flex;
+        flex-direction: row;
+        gap: 2rem; */
+        min-height: auto;
+
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+        width: 60%;
+    }
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .contact-section {
+        /* display: flex;
+        flex-direction: row;
+        gap: 2rem; */
+        min-height: auto;
+
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .contact-section {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+}
+
+/* 목록 */
+
+/* Section */
+.contact-section {
+}
+
+/* Intro */
+.contact-intro {
+}
+
+.contact-title {
+}
+
+.contact-divider {
+}
+
+.contact-message {
+}
+
+.contact-message p {
+}
+
+/* Form Wrapper */
+.contact-form-wrapper {
+}
+
+/* Card */
+.contact-card {
+}
+
+.contact-card-header {
+}
+
+.contact-card-title {
+}
+
+.contact-card-description {
+}
+
+.contact-card-content {
+}
+
+/* Form */
+.contact-form {
+}
+
+.contact-input {
+}
+
+.contact-form-divider {
+}
+
+.contact-textarea {
+}
+
+.contact-submit-button {
+}
+
+.contact-info-list {
+}
+
+.contact-info-card {
+}
+
+.contact-info-content {
+}
+.contact-info-icon {
+}
